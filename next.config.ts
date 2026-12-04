@@ -20,6 +20,9 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "cdnjs.cloudflare.com" },
     ],
   },
+  experimental: {
+    agentUpgrade: "security",
+  },
 };
 
 export default nextConfig;
